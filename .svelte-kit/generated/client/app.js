@@ -22,7 +22,7 @@ export const server_loads = [0];
 export const dictionary = {
 		"/": [2],
 		"/games": [3],
-		"/sites": [4],
+		"/projects": [4],
 		"/stories": [5]
 	};
 

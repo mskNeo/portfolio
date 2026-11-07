@@ -6,7 +6,7 @@
 	"/games": [
 		"src/routes/+layout.server.ts"
 	],
-	"/sites": [
+	"/projects": [
 		"src/routes/+layout.server.ts"
 	],
 	"/stories": [

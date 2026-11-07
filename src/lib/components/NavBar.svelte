@@ -6,9 +6,9 @@
 
   const pages = [
     { name: 'Home', href: '/' },
-    { name: 'Sites', href: '/sites' },
     { name: 'Games', href: '/games' },
-    { name: 'Stories', href: '/stories' }
+    { name: 'Stories', href: '/stories' },
+    { name: 'Projects', href: '/projects' },
   ];
 
   let toggle = $state(false);

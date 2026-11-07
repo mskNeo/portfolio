@@ -1,1 +1,0 @@
-<h1 class="page-title">Sites</h1>
