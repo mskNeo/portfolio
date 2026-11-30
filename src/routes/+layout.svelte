@@ -4,13 +4,6 @@
 	import { NavBar } from '$lib/components';
 
 	let { children } = $props();
-
-	const breakpoints = {
-		sm: '640px',
-		md: '768px',
-		lg: '1024px',
-		xl: '1280px'
-	};
 </script>
 
 <svelte:head>

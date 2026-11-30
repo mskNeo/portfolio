@@ -9,6 +9,7 @@
     { name: 'Games', href: '/games' },
     { name: 'Stories', href: '/stories' },
     { name: 'Projects', href: '/projects' },
+    { name: 'Blog', href: '/blog' },
   ];
 
   let toggle = $state(false);
@@ -170,7 +171,7 @@
   }
 
   /* --- Desktop breakpoint --- */
-  @media (min-width: 769px) {
+  @media (min-width: 768px) {
     .navbar__toggle {
       display: none;
     }
@@ -183,9 +184,9 @@
       display: flex;
       flex-direction: row;
       align-items: center;
-	  justify-content: flex-end;
-	  gap: 2rem;
-	  margin: 1rem 2rem;
+      justify-content: flex-end;
+      gap: 2rem;
+      margin: 1rem 2rem;
     }
 
     .navbar__overlay {
