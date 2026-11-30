@@ -1,19 +1,25 @@
 <script lang="ts">
     type CardProps = {
         title: string;
-        description: string;
-        image: string;
-        url: string | undefined;
+        description?: string;
+        datetime?: string;
+        image?: string;
+        url?: string;
     };
-    let { title, description, image, url }: CardProps = $props();
+    let { title, description, image, url, datetime }: CardProps = $props();
 </script>
 
 {#if url}
     <a href={url} target="_blank" rel="noopener noreferrer">
         <div class="card">
-            <img src={image} alt={title} class="card__image" />
+            {#if image != null}
+                <img src={image} alt={title} class="card__image" /> 
+            {/if}
             <div class="card__content">
                 <h2 class="card__title">{title}</h2>
+                {#if datetime != null}
+                    <time datetime={datetime}>{new Date(datetime).toLocaleDateString('en-US', { dateStyle: 'long' })}</time>
+                {/if}
                 <p class="card__description">{description}</p>
             </div>
         </div>

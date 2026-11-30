@@ -18,9 +18,7 @@ const metas = import.meta.glob<PostMeta>('/src/posts/*.md', {
   eager: true,
   import: 'metadata'
 });
-console.log("meta", metas);
 const mods = import.meta.glob('/src/posts/*.md', { eager: true });
-console.log(Object.keys(mods['/src/posts/hello-world.md'] as object));
 // Lazy: full post components load only when requested
 const loaders = import.meta.glob<{ default: Component; metadata: PostMeta }>(
   '/src/posts/*.md'

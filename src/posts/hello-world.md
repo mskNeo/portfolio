@@ -4,7 +4,6 @@ date: 2026-11-30
 description: My first post!
 published: true
 ---
-<h1>test</h1>
 
 ## Welcome
 
